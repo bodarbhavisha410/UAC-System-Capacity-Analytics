@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed company data
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Model files
+models/*.joblib
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
